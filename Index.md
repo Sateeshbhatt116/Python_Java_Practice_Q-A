@@ -36,6 +36,7 @@ All solved problems organized by pattern/category.
 - [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20As%20Appears%20Before%20All%20Bs) - *Easy*
 
 ## Math & Geometry
+- [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) - *Medium*
 - [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) - *Hard*
 - [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) - *Easy*
 
