@@ -44,3 +44,6 @@ All solved problems organized by pattern/category.
 - [Basic Calculator](./LeetCode/Hard/Basic%20Calculator) - *Hard*
 - [Maximal Rectangle](./LeetCode/Hard/Maximal%20Rectangle) - *Hard*
 - [Largest Rectangle in Histogram](./LeetCode/Hard/Largest%20Rectangle%20in%20Histogram) - *Hard*
+
+## Breadth-First Search (BFS)
+- [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) - *Hard*
