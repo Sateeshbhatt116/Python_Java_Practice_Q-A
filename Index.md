@@ -33,6 +33,7 @@ All solved problems organized by pattern/category.
 - [Product of the Last K Numbers](./LeetCode/Medium/Product%20of%20the%20Last%20K%20Numbers) - *Medium*
 
 ## string
+- [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) - *Easy*
 - [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20As%20Appears%20Before%20All%20Bs) - *Easy*
 
 ## Math & Geometry
