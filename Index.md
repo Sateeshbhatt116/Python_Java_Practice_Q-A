@@ -49,3 +49,6 @@ All solved problems organized by pattern/category.
 
 ## Breadth-First Search (BFS)
 - [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) - *Hard*
+
+## dfs
+- [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) - *Hard*
