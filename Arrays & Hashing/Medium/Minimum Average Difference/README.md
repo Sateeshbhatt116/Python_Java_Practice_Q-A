@@ -1,0 +1,95 @@
+# Minimum Average Difference
+
+| Field | Value |
+|-------|-------|
+| **Platform** | LeetCode |
+| **Difficulty** | Medium |
+| **Language** | java |
+| **Solved On** | December 8, 2026 |
+| **Tags** | Array, Prefix Sum |
+| **Link** | [View Problem](https://leetcode.com/problems/minimum-average-difference/) |
+| **Runtime** | 5 ms |
+| **Memory** | 92.2 MB |
+
+## Problem Description
+
+<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of length <code>n</code>.</p>
+
+<p>The <strong>average difference</strong> of the index <code>i</code> is the <strong>absolute</strong> <strong>difference</strong> between the average of the <strong>first</strong> <code>i + 1</code> elements of <code>nums</code> and the average of the <strong>last</strong> <code>n - i - 1</code> elements. Both averages should be <strong>rounded down</strong> to the nearest integer.</p>
+
+<p>Return<em> the index with the <strong>minimum average difference</strong></em>. If there are multiple such indices, return the <strong>smallest</strong> one.</p>
+
+<p><strong>Note:</strong></p>
+
+<ul>
+	<li>The <strong>absolute difference</strong> of two numbers is the absolute value of their difference.</li>
+	<li>The <strong>average</strong> of <code>n</code> elements is the <strong>sum</strong> of the <code>n</code> elements divided (<strong>integer division</strong>) by <code>n</code>.</li>
+	<li>The average of <code>0</code> elements is considered to be <code>0</code>.</li>
+</ul>
+
+<p>&nbsp;</p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">Java</button></span></span><strong class="example">Example 1:</strong></p>
+
+<pre><strong>Input:</strong> nums = [2,5,3,9,5,3]
+<strong>Output:</strong> 3
+<strong>Explanation:</strong>
+- The average difference of index 0 is: |2 / 1 - (5 + 3 + 9 + 5 + 3) / 5| = |2 / 1 - 25 / 5| = |2 - 5| = 3.
+- The average difference of index 1 is: |(2 + 5) / 2 - (3 + 9 + 5 + 3) / 4| = |7 / 2 - 20 / 4| = |3 - 5| = 2.
+- The average difference of index 2 is: |(2 + 5 + 3) / 3 - (9 + 5 + 3) / 3| = |10 / 3 - 17 / 3| = |3 - 5| = 2.
+- The average difference of index 3 is: |(2 + 5 + 3 + 9) / 4 - (5 + 3) / 2| = |19 / 4 - 8 / 2| = |4 - 4| = 0.
+- The average difference of index 4 is: |(2 + 5 + 3 + 9 + 5) / 5 - 3 / 1| = |24 / 5 - 3 / 1| = |4 - 3| = 1.
+- The average difference of index 5 is: |(2 + 5 + 3 + 9 + 5 + 3) / 6 - 0| = |27 / 6 - 0| = |4 - 0| = 4.
+The average difference of index 3 is the minimum average difference so return 3.
+</pre>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<pre><strong>Input:</strong> nums = [0]
+<strong>Output:</strong> 0
+<strong>Explanation:</strong>
+The only index is 0 so return 0.
+The average difference of index 0 is: |0 / 1 - 0| = |0 - 0| = 0.
+</pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>0 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>
+</ul>
+
+
+##  Top Community Optimal Approach
+
+<details>
+<summary>Click to expand</summary>
+
+**Title**: A few lines Java Solution
+**Author**: [@Steve12138](https://leetcode.com/Steve12138/)
+**Upvotes**: 42 👍
+**Link**: [View Original Post](https://leetcode.com/problems/minimum-average-difference/solutions/1994628/)
+
+---
+
+Calculate the sum first and then minus the left sum in te for loop.
+```
+public int minimumAverageDifference(int[] nums) {
+	int len = nums.length, res = 0;
+	long min = Integer.MAX_VALUE, sum = 0, leftSum = 0, rightSum = 0;
+	for (int num : nums)
+		sum += num;
+	for (int i = 0; i < len; i++) {
+		leftSum += nums[i];
+		rightSum = sum - leftSum;
+		long diff = Math.abs(leftSum / (i + 1) - (len - i == 1 ? 0 : rightSum / (len -i - 1)));
+		if (diff < min) {
+			min = diff;
+			res = i;
+		}
+	}
+	return res;
+}
+```
+
+</details>
