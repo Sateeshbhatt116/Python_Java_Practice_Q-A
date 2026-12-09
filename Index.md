@@ -23,6 +23,7 @@ All solved problems organized by pattern/category.
 - [Find Subtree Sizes After Changes](./LeetCode/Medium/Find%20Subtree%20Sizes%20After%20Changes) - *Medium*
 
 ## Arrays & Hashing
+- [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) - *Hard*
 - [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) - *Medium*
 - [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) - *Medium*
 - [Maximum Number of Items From Sale II](./LeetCode/Medium/Maximum%20Number%20of%20Items%20From%20Sale%20II) - *Medium*
