@@ -36,6 +36,7 @@ All solved problems organized by pattern/category.
 - [Product of the Last K Numbers](./LeetCode/Medium/Product%20of%20the%20Last%20K%20Numbers) - *Medium*
 
 ## string
+- [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) - *Medium*
 - [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) - *Medium*
 - [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) - *Medium*
 - [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) - *Easy*
