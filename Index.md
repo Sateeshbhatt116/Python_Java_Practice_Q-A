@@ -23,6 +23,7 @@ All solved problems organized by pattern/category.
 - [Find Subtree Sizes After Changes](./LeetCode/Medium/Find%20Subtree%20Sizes%20After%20Changes) - *Medium*
 
 ## Arrays & Hashing
+- [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) - *Medium*
 - [Count Fertile Pyramids in a Land](./LeetCode/Hard/Count%20Fertile%20Pyramids%20in%20a%20Land) - *Hard*
 - [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) - *Medium*
 - [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) - *Hard*
