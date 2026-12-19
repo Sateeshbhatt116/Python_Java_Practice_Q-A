@@ -23,6 +23,7 @@ All solved problems organized by pattern/category.
 - [Find Subtree Sizes After Changes](./LeetCode/Medium/Find%20Subtree%20Sizes%20After%20Changes) - *Medium*
 
 ## Arrays & Hashing
+- [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) - *Easy*
 - [Minimum Cost to Divide Array Into Subarrays](./LeetCode/Hard/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) - *Hard*
 - [Longest Arithmetic Sequence After Changing At Most One Element](./LeetCode/Medium/Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element) - *Medium*
 - [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) - *Medium*
