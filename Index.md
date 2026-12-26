@@ -23,6 +23,7 @@ All solved problems organized by pattern/category.
 - [Find Subtree Sizes After Changes](./LeetCode/Medium/Find%20Subtree%20Sizes%20After%20Changes) - *Medium*
 
 ## Arrays & Hashing
+- [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) - *Easy*
 - [Shortest Path With At Most K Consecutive Identical Characters](./LeetCode/Medium/Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters) - *Medium*
 - [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) - *Hard*
 - [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) - *Easy*
