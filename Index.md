@@ -55,6 +55,7 @@ All solved problems organized by pattern/category.
 - [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20As%20Appears%20Before%20All%20Bs) - *Easy*
 
 ## Math & Geometry
+- [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
 - [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) - *Medium*
 - [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) - *Medium*
 - [Divide Two Integers](./LeetCode/Medium/Divide%20Two%20Integers) - *Medium*
