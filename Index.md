@@ -48,6 +48,7 @@ All solved problems organized by pattern/category.
 - [Product of the Last K Numbers](./LeetCode/Medium/Product%20of%20the%20Last%20K%20Numbers) - *Medium*
 
 ## string
+- [Minimum Add to Make Parentheses Valid](./LeetCode/Medium/Minimum%20Add%20to%20Make%20Parentheses%20Valid) - *Medium*
 - [Score of Parentheses](./LeetCode/Medium/Score%20of%20Parentheses) - *Medium*
 - [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) - *Easy*
 - [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) - *Medium*
