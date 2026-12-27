@@ -48,6 +48,7 @@ All solved problems organized by pattern/category.
 - [Product of the Last K Numbers](./LeetCode/Medium/Product%20of%20the%20Last%20K%20Numbers) - *Medium*
 
 ## string
+- [Minimum Insertions to Balance a Parentheses String](./LeetCode/Medium/Minimum%20Insertions%20to%20Balance%20a%20Parentheses%20String) - *Medium*
 - [Remove Outermost Parentheses](./LeetCode/Easy/Remove%20Outermost%20Parentheses) - *Easy*
 - [Remove Invalid Parentheses](./LeetCode/Hard/Remove%20Invalid%20Parentheses) - *Hard*
 - [Minimum Add to Make Parentheses Valid](./LeetCode/Medium/Minimum%20Add%20to%20Make%20Parentheses%20Valid) - *Medium*
