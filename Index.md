@@ -88,3 +88,6 @@ All solved problems organized by pattern/category.
 
 ## dfs
 - [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) - *Hard*
+
+## Graphs
+- [Maximum Profit from Valid Topological Order in DAG](./LeetCode/Hard/Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) - *Hard*
