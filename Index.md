@@ -94,3 +94,6 @@ All solved problems organized by pattern/category.
 ## Graphs
 - [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
 - [Maximum Profit from Valid Topological Order in DAG](./LeetCode/Hard/Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) - *Hard*
+
+## binary search
+- [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
