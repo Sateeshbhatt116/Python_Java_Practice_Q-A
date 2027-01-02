@@ -1,0 +1,26 @@
+class Solution {
+    public String multiply(String num1, String num2) {
+        int m = num1.length();
+        int n = num2.length();
+        int[] res = new int[m + n];
+
+        for (int i = m - 1; i >= 0; i--) {
+            int a = num1.charAt(i) - '0';
+            for (int j = n - 1; j >= 0; j--) {
+                int b = num2.charAt(j) - '0';
+
+                int sum = a * b + res[i + j + 1];
+                res[i + j + 1] = sum % 10;
+                res[i + j] += sum / 10;
+            }
+        }
+
+        StringBuilder sb = new StringBuilder();
+        for (int digit : res) {
+            if (sb.length() == 0 && digit == 0) continue; // skip leading zeros
+            sb.append(digit);
+        }
+
+        return sb.length() == 0 ? "0" : sb.toString();
+    }
+}
